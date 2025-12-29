@@ -1,0 +1,14 @@
+Extra Credit:
+
+1. Random initial direction for the ball at game start.
+2. Ball changes color each time it bounces off a paddle.
+3. Unpredictable bounces with slight random changes to ball trajectory.
+4. Ball accelerates when the streak reaches a multiple of 10.
+5. Streak counter that tracks how many times the ball is successfully hit without missing
+6. High score tracking for longest streak achieved.
+7. Background color changes each time the ball bounces off a paddle.
+8. Ball trail effect which leaves fading circles behind as it moves.
+9. Paddle flash effect (green paddles light up on hits).
+10. Gradual continuous speed increase over time to keep gameplay challenging.
+11. Speed Level indicator that increases as the ball speeds up.
+
