@@ -1,1 +1,1 @@
-# Lab1-Pong
+# Pong-Game
